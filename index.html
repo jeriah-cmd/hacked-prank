@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CRITICAL SECURITY ALERT - DEVICE LOCKED</title>
+  <link rel="stylesheet" href="style.css"/>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="overlay"></div>
+  
+  <div class="container">
+    <div class="header">
+      <h1>FEDERAL BUREAU OF INVESTIGATION</h1>
+      <h2>CYBER CRIME DIVISION — DEVICE SEIZED</h2>
+      <div class="alert-border">SYSTEM LOCKED — IMMEDIATE ACTION REQUIRED</div>
+    </div>
+
+    <div class="warning">
+      <p><strong>Case Reference:</strong> FBI-2026-CYBER-4871293</p>
+      <p><strong>Your IP:</strong> 104.28.XX.XX — Location: Detected in Central America region</p>
+      <p><strong>Violation(s) Detected:</strong></p>
+      <ul>
+        <li>18 U.S.C. § 2252 — Distribution / possession of prohibited material</li>
+        <li>18 U.S.C. § 1030 — Unauthorized access / computer fraud</li>
+        <li>18 U.S.C. § 1956 — Money laundering via cryptocurrency</li>
+      </ul>
+      <p>This device has been locked pursuant to federal warrant. All activity is logged and preserved for prosecution.</p>
+    </div>
+
+    <div class="timer-section">
+      <h3>Time Remaining Until Evidence Submission & Prosecution Referral</h3>
+      <div id="countdown">24:00:00</div>
+      <p class="small">Payment or compliance required to prevent escalation. Fine: $2,300 USD (BTC/USDT accepted)</p>
+    </div>
+
+    <div class="progress-section">
+      <p>Evidence upload in progress…</p>
+      <div class="progress-bar">
+        <div id="progress-fill" style="width: 0%;"></div>
+      </div>
+      <span id="progress-text">0%</span>
+    </div>
+
+    <div class="input-area">
+      <label>Enter Decryption / Unlock Code (if provided by investigating officer):</label>
+      <input type="text" id="unlock-input" placeholder="XXXX-XXXX-XXXX-XXXX" autocomplete="off"/>
+      <button id="unlock-btn">SUBMIT CODE</button>
+      <p id="error-msg" class="error">Invalid code. Try again or wait for federal instructions.</p>
+    </div>
+
+    <div class="footer">
+      <p><strong>Do NOT restart, power off, or close this window.</strong> Doing so may result in permanent data loss and immediate warrant execution.</p>
+      <p class="exit-hint">To exit prank (for victim): Press ESC key twice quickly.</p>
+    </div>
+  </div>
+</body>
+</html>
